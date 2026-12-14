@@ -9,19 +9,19 @@ importers:
   .:
     dependencies:
       '@edrlab/thorium-web':
-        specifier: ^1.8.0
+        specifier: ~1.8.0
         version: 1.8.0(78e1b0168d45a7aa845853a0e8d0a327)
       '@readium/css':
         specifier: ^2.0.5
         version: 2.0.5
       '@readium/navigator':
-        specifier: ^2.19.1
+        specifier: ~2.19.1
         version: 2.19.1(typescript@5.9.3)
       '@readium/navigator-html-injectables':
-        specifier: ^2.11.3
+        specifier: ~2.11.3
         version: 2.11.3
       '@readium/shared':
-        specifier: ^2.11.0
+        specifier: ~2.11.0
         version: 2.11.0
       '@reduxjs/toolkit':
         specifier: ^2.11.2

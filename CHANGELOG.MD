@@ -5,6 +5,41 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.0] – 2026–12–14
+
+### Added
+
+- Read aloud for EPUB and WebPub publications via Thorium Web 1.8.0, with the sentence and word being read highlighted, available as an action with a mini player and an expanded player;
+- Read aloud can start from a press on the content, reattach after navigating away while reading, and keep the screen awake;
+- Read aloud settings: voice (including voices for the publication’s other languages, language override, volume and pitch), highlight (presets, sentence and word styles, highlight themes per reading theme), prosody (presets, rate, pauses) and verbosity (what is read and how content is announced from its role, how notes, page breaks, glossary and bibliography references are read, abbreviation expansion);
+- Volume, rate, sleep timer and settings actions in the read aloud players;
+- “Le Rouge et le Noir” (multilingual French/English EPUB) on the homepage.
+
+### Changed
+
+- Updated Thorium Web to 1.8.0 and Readium dependencies (`@readium/navigator` 2.19.1, `@readium/shared` 2.11.0, `@readium/navigator-html-injectables` 2.11.3);
+- Updated Next.js to 16.3.6, React to 19.3.1, i18next to 26 and react-i18next to 17;
+- Thorium Web and Readium dependencies are now pinned to patch ranges (`~`), as their minor releases can contain breaking changes;
+- Cover URLs are now proxied through a `resolveCoverUrl` resolver as Thorium Web no longer does it by default;
+- Settings are now tied to the publication and follow storage strategies: global (shared by all publications), glocal (per publication, starting from the last value used) or local (per publication only);
+- `popover` and `modal` layout constraints accept a `{ width, height }` object to set a max-height;
+- A docker with a single option is no longer shown;
+- Updated translations.
+
+### Fixed
+
+- Tooltips no longer render unpositioned after a quick close, and `Escape` blurs a focused button or link while its tooltip is shown;
+- A breakpoint restored from the store is no longer reset to `null` on load;
+- Action popovers in collapsible bars are anchored to their own button;
+- Locales that don’t exist, such as `pt`, are no longer requested;
+- Action icons fall back to their tooltip label as accessible name, and audio playback actions have accessible names;
+- Loading a newer publication is no longer overwritten by an older load, and manifest errors no longer leave it loading forever;
+- Bottom sheets with a `content-height` detent now move focus into themselves when opened;
+- Modal and fullscreen sheets now show above a popover they are opened from;
+- Audio: single-file audiobooks (e.g. m4b) are no longer reported at their start or end from the first second, and previous/next track is disabled on the first/last track;
+- Audio: the selected sleep timer preset stays highlighted while the timer runs;
+- Audio: the cover fetch is no longer aborted on unmount, which broke later loads of the same URL in Chromium.
+
 ## [1.7.0] – 2026–10–07
 
 ### Added

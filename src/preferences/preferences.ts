@@ -43,6 +43,7 @@ export const playgroundPreferences = createPreferences<CustomKeys>({
     reflowOrder: [
       ThActionsKeys.settings,
       ThActionsKeys.toc,
+      ThActionsKeys.readAloud,
       ThActionsKeys.fullscreen,
       ThActionsKeys.jumpToPosition,
       PlaygroundActionsKeys.layoutPresets,
@@ -51,6 +52,7 @@ export const playgroundPreferences = createPreferences<CustomKeys>({
     fxlOrder: [
       ThActionsKeys.settings,
       ThActionsKeys.toc,
+      ThActionsKeys.readAloud,
       ThActionsKeys.jumpToPosition,
       ThActionsKeys.fullscreen,
       PlaygroundActionsKeys.readerSettings

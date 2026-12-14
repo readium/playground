@@ -39,6 +39,8 @@ const epubPlugins = async (): Promise<ThPlugin[]> => {
   }];
 };
 
+const resolveCoverUrl = (url: string) => `/api/proxy?url=${ encodeURIComponent(url) }`;
+
 export const CustomReader = (props: Omit<ReaderComponentProps<ReaderProfile | null>, "plugins">) => {
   useEffect(() => {
     if (props.profile === "epub") {
@@ -56,6 +58,7 @@ export const CustomReader = (props: Omit<ReaderComponentProps<ReaderProfile | nu
     <StatefulReaderWrapper
       { ...props }
       plugins={{ epub: epubPlugins }}
+      resolveCoverUrl={ resolveCoverUrl }
       preferences={
         props.profile === "audio"
           ? { initialPreferences: defaultAudioPreferences }

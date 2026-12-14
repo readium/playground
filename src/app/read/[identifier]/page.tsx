@@ -40,6 +40,7 @@ export default function BookPage({ params }: Props) {
     isLoading,
     error,
     publication,
+    selfLink,
     profile,
     localDataKey
   } = usePublication({
@@ -67,6 +68,7 @@ export default function BookPage({ params }: Props) {
             profile={ profile ?? undefined }
             publication={ publication }
             localDataKey={ localDataKey }
+            publicationKey={ selfLink }
             isLoading={ isLoading || readerLoading }
           />
         )

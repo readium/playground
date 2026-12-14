@@ -38,6 +38,7 @@ export default function ManifestPage({ params }: Props) {
     isLoading: publicationLoading,
     error,
     publication,
+    selfLink,
     profile,
     localDataKey
   } = usePublication({
@@ -65,6 +66,7 @@ export default function ManifestPage({ params }: Props) {
             profile={ profile ?? undefined }
             publication={ publication }
             localDataKey={ localDataKey }
+            publicationKey={ selfLink }
             isLoading={ publicationLoading || readerLoading }
           />
         )

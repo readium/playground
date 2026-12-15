@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.1] – 2026–12–15
+
+### Changed
+
+- Updated Thorium Web to 1.8.1;
+- Updated Estonian translation.
+
+### Fixed
+
+- Regional browser languages now resolve to a supported locale: base language first (`en-GB` → English), then the first regional variant (`pt` → Brazilian Portuguese), and the first preferred language wins.
+
 ## [1.8.0] – 2026–12–14
 
 ### Added

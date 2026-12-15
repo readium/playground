@@ -1,6 +1,6 @@
 {
   "name": "@readium/playground",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "description": "Play with Readium technologies in this reference deployment of Thorium Web",
   "keywords": [
     "readium",
@@ -44,7 +44,7 @@
     "copy-assets": "pnpm locales && pnpm fonts"
   },
   "dependencies": {
-    "@edrlab/thorium-web": "~1.8.0",
+    "@edrlab/thorium-web": "~1.8.1",
     "@readium/css": "^2.0.5",
     "@readium/navigator": "~2.19.1",
     "@readium/navigator-html-injectables": "~2.11.3",
